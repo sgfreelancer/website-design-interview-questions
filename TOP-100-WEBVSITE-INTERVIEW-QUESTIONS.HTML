@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Top 100 Website Design Interview Questions & Answers</title>
+  <meta name="description" content="Top 100 website design interview questions with answers covering HTML, CSS, responsive design, accessibility, performance, UX, tools, and process." />
+  <style>
+    :root{
+      --bg:#f6f8fb;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent:#2563eb;
+      --radius:10px;
+      --max-w:1100px;
+      --gap:12px;
+      --q-number-width:42px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial;
+      background:var(--bg);
+      color:#0f172a;
+      padding:28px;
+      display:flex;
+      justify-content:center;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+    .wrap{
+      width:100%;
+      max-width:var(--max-w);
+    }
+    header{
+      display:flex;
+      gap:16px;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:18px;
+    }
+    .title{
+      display:flex;
+      flex-direction:column;
+    }
+    h1{font-size:1.25rem;margin:0}
+    p.lead{margin:4px 0 0;color:var(--muted);font-size:0.95rem}
+    .controls{display:flex;gap:10px;align-items:center}
+    input[type=search]{padding:10px 12px;border-radius:10px;border:1px solid #e6eef8;min-width:320px}
+    button{background:var(--accent);color:#fff;border:none;padding:10px 12px;border-radius:10px;cursor:pointer}
+    button.secondary{background:#eef2ff;color:var(--accent);border:1px solid rgba(37,99,235,0.14)}
+    .card{background:var(--card);border-radius:var(--radius);padding:18px;margin-top:8px;box-shadow:0 8px 30px rgba(2,6,23,0.04)}
+    .meta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;color:var(--muted);font-size:0.95rem;margin-bottom:12px}
+    .list{display:grid;gap:10px}
+    details.qa{
+      background:linear-gradient(180deg,#fff,#fbfdff);
+      border-radius:8px;padding:12px;border:1px solid rgba(15,23,42,0.04);
+      box-shadow:0 2px 6px rgba(2,6,23,0.03);
+    }
+    details.qa[open]{box-shadow:0 10px 40px rgba(2,6,23,0.06)}
+    summary{
+      list-style:none;
+      display:flex;
+      align-items:center;
+      gap:12px;
+      cursor:pointer;
+      font-weight:600;
+      padding:6px 0;
+    }
+    summary::-webkit-details-marker{display:none}
+    .q-number{width:var(--q-number-width);flex-shrink:0;color:var(--accent);font-weight:700}
+    .answer{color:#374151;margin-top:8px;line-height:1.6}
+    .tags{margin-top:8px;color:var(--muted);font-size:0.9rem}
+    .footer{margin-top:16px;color:var(--muted);font-size:0.9rem;text-align:center}
+    .controls-mobile{display:none}
+    @media (max-width:840px){
+      header{flex-direction:column;align-items:flex-start;gap:12px}
+      input[type=search]{min-width:220px}
+      .controls{flex-wrap:wrap}
+    }
+    @media (max-width:520px){
+      .q-number{display:none}
+      .controls-mobile{display:block}
+    }
+    /* Print styles */
+    @media print{
+      body{padding:8mm;background:#fff}
+      .controls, .footer{display:none}
+      details.qa{box-shadow:none;border:none;padding:0;margin:0}
+      summary{font-weight:700}
+      .answer{color:#000}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="title">
+        <h1>Top 100 Website Design Interview Questions & Answers</h1>
+        <p class="lead">Concise, interview-ready answers covering HTML, CSS, responsive design, accessibility, performance, UX, tools and process.</p>
+      </div>
+
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search questions or answers (type to filter)" aria-label="Search questions and answers" />
+        <button id="copyBtn" title="Copy visible Q&A">Copy Visible</button>
+        <button id="printBtn" class="secondary" title="Print this page">Print</button>
+      </div>
+    </header>
+
+    <section class="card" aria-labelledby="listTitle">
+      <div class="meta">
+        <div id="count">100 Q&A</div>
+        <div class="tags">Categories: Basics • Layout • Responsive • Accessibility • Performance • UX • Tools • Process</div>
+      </div>
+
+      <div id="list" class="list" role="list" aria-label="Interview Q and A list">
+        <!-- Q&A entries start -->
+        <!-- Each Q/A uses <details class="qa"><summary>Question</summary><div class="answer">Answer</div></details> -->
+        
+        <details class="qa"><summary><span class="q-number">1.</span>What is responsive web design and why is it important?</summary>
+          <div class="answer">Responsive web design is an approach that makes web pages render well on a variety of devices and window or screen sizes. It’s important because users access sites from phones, tablets, and desktops — responsive design ensures usability, accessibility, and better SEO.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">2.</span>What is the difference between responsive and adaptive design?</summary>
+          <div class="answer">Responsive design fluidly adjusts layout using flexible grids and media queries; a single layout adapts continuously. Adaptive design uses multiple fixed layouts for specific breakpoints — the site selects the closest layout for the device.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">3.</span>Explain mobile-first design. When should you use it?</summary>
+          <div class="answer">Mobile-first means designing for the smallest screens first and progressively enhancing for larger screens. Use it when the primary audience uses mobile devices, or when you want to force prioritization of content and performance.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">4.</span>What does the viewport meta tag do?</summary>
+          <div class="answer">The viewport meta tag controls layout on mobile browsers (e.g., <code>&lt;meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"&gt;</code>). It ensures the page scales and dimensions match the device width.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">5.</span>How do CSS media queries work?</summary>
+          <div class="answer">Media queries apply CSS when certain conditions are met (screen width, orientation, resolution). Example: <code>@media (min-width: 768px) { ... }</code> applies styles at 768px and wider.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">6.</span>How would you make images responsive?</summary>
+          <div class="answer">Use fluid sizing (<code>max-width:100%;height:auto;</code>), the <code>srcset</code>/<code>sizes</code> attributes, or the <code>&lt;picture&gt;</code> element to serve appropriate image sizes/formats. Also consider lazy-loading.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">7.</span>Compare CSS Grid and Flexbox. When to use each?</summary>
+          <div class="answer">Flexbox is 1D (row or column) — best for aligning items along one axis. Grid is 2D — best for complex layouts with rows and columns. Use Flexbox for navs, toolbars, small component alignment; Grid for page layouts and complex components.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">8.</span>What is the CSS box model?</summary>
+          <div class="answer">The box model consists of content, padding, border, and margin. The element's total size = width + padding + border + margin (depending on box-sizing).</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">9.</span>Explain the difference between <code>content-box</code> and <code>border-box</code>.</summary>
+          <div class="answer">With <code>content-box</code> (default), width/height apply to the content area; padding and border are added outside. With <code>border-box</code>, width/height include padding and border, making sizing easier for layouts.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">10.</span>How does CSS specificity work?</summary>
+          <div class="answer">Specificity rules rank selectors: inline styles > IDs > classes/attributes/pseudo-classes > element selectors. When conflicts occur, the rule with higher specificity wins; tie-breaker is later source order.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">11.</span>What is the cascade and how does inheritance affect styles?</summary>
+          <div class="answer">The cascade determines which CSS rules apply, considering origin, specificity, and order. Inheritance passes certain properties from parent to child (e.g., color, font-family), but many properties are not inherited by default.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">12.</span>How does z-index and stacking context work?</summary>
+          <div class="answer">z-index controls stacking order within a stacking context. New stacking contexts are created by elements with position and z-index, opacity < 1, transform, CSS filters, etc. Elements in different stacking contexts don't compare z-index directly.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">13.</span>Explain CSS positioning: static, relative, absolute, fixed, sticky.</summary>
+          <div class="answer">static: default flow. relative: offset from normal position (space preserved). absolute: positioned relative to nearest positioned ancestor (removed from flow). fixed: relative to viewport. sticky: behaves like relative until scrolling crosses threshold, then fixed.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">14.</span>What are semantic HTML elements and why use them?</summary>
+          <div class="answer">Semantic elements (header, main, nav, article, section, footer) describe document structure, improving accessibility, SEO, and code readability for developers and assistive tech.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">15.</span>What are ARIA roles and when should you use them?</summary>
+          <div class="answer">ARIA roles and attributes add accessibility semantics to custom components when native HTML can't convey meaning. Use ARIA to improve screen reader support but prefer native elements when possible.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">16.</span>How do you ensure accessible color contrast on a page?</summary>
+          <div class="answer">Follow WCAG contrast ratios (4.5:1 for normal text, 3:1 for large text). Use tools to test contrast and ensure sufficient difference between text and background colors.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">17.</span>What is the purpose of <code>alt</code> attributes on images?</summary>
+          <div class="answer">The <code>alt</code> attribute provides descriptive text for images used by screen readers and displays if images fail to load. It improves accessibility and SEO.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">18.</span>How do you make forms accessible?</summary>
+          <div class="answer">Use semantic form controls, <code>&lt;label&gt;</code> elements or <code>aria-label</code>, fieldset/legend for groups, proper input types, clear error messaging, and keyboard focus order.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">19.</span>What techniques improve keyboard navigation on a site?</summary>
+          <div class="answer">Ensure logical tab order, visible focus styles, use of semantic links/buttons, skip links, and ARIA where necessary. Avoid trapping focus and test with keyboard only.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">20.</span>How does heading structure (h1–h6) affect accessibility and SEO?</summary>
+          <div class="answer">Headings create document structure for screen readers and spiders. Use one <code>h1</code> per page as the main title and hierarchical headings for sections to improve accessibility and SEO.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">21.</span>What is progressive enhancement vs graceful degradation?</summary>
+          <div class="answer">Progressive enhancement builds from a basic, functioning experience and layers advanced features for capable browsers. Graceful degradation starts with a complex experience and attempts to preserve functionality in older browsers.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">22.</span>How do <code>srcset</code> and <code>sizes</code> work for responsive images?</summary>
+          <div class="answer"><code>srcset</code> lists image sources with widths or pixel densities; <code>sizes</code> tells the browser how much layout space the image will take. The browser picks the most appropriate file to download.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">23.</span>When would you use the <code>&lt;picture&gt;</code> element?</summary>
+          <div class="answer">Use <code>&lt;picture&gt;</code> to serve different images or crops based on media queries (e.g., art direction) or to provide fallback formats for different browsers.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">24.</span>What is lazy loading and why use it?</summary>
+          <div class="answer">Lazy loading defers loading offscreen images and resources until they are needed, reducing initial page load time, saving bandwidth, and improving performance.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">25.</span>How do web fonts impact performance and how to mitigate it?</summary>
+          <div class="answer">Web fonts add extra network requests and rendering delays (FOIT/FOUT). Mitigate by preloading critical fonts, using font-display (swap), subsetting, and serving modern formats (WOFF2).</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">26.</span>What are CSS custom properties (variables) and their advantages?</summary>
+          <div class="answer">CSS variables (<code>--var</code>) store values reusable across CSS, support runtime theming, and can be scoped. They reduce duplication and improve maintainability compared to static constants.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">27.</span>Explain the difference between CSS transitions and animations.</summary>
+          <div class="answer">Transitions animate between two states when a property changes. Animations (keyframes) define more complex, multi-step animations that can run automatically and loop.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">28.</span>What is hardware acceleration and how do transform/opacity help?</summary>
+          <div class="answer">Hardware acceleration offloads certain rendering operations to the GPU. Using transform and opacity often triggers compositing layers, which are GPU-friendly and avoid layout/reflow, improving animation performance.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">29.</span>What is the critical rendering path?</summary>
+          <div class="answer">The critical rendering path is the sequence the browser follows to convert HTML/CSS/JS into pixels. Optimizing it (reduce critical resources, inline critical CSS) speeds first render and perceived performance.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">30.</span>Which resources are render-blocking and how to optimize them?</summary>
+          <div class="answer">CSS and synchronous JavaScript can block rendering. Optimize by minimizing CSS, inlining critical CSS, deferring/non-blocking scripts, and using async or defer for non-critical JS.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">31.</span>How do you optimize images (formats, compression, sizing)?</summary>
+          <div class="answer">Choose appropriate formats (WebP/AVIF for photos, SVG for vector), compress without quality loss, serve appropriately sized images via <code>srcset</code>, and use responsive cropping and lazy loading.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">32.</span>Benefits of modern image formats like WebP and AVIF?</summary>
+          <div class="answer">WebP/AVIF provide better compression and smaller file sizes compared to JPEG/PNG, resulting in faster loads. AVIF often yields the best compression but has varying browser support; provide fallbacks.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">33.</span>What is native lazy-loading support?</summary>
+          <div class="answer">Native lazy-loading uses the <code>loading=\"lazy\"</code> attribute on <code>&lt;img&gt;</code> and <code>&lt;iframe&gt;</code> to defer offscreen resource loading without JavaScript libraries. It's widely supported in modern browsers.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">34.</span>What is the role of a CDN?</summary>
+          <div class="answer">A CDN caches and serves static assets from geographically distributed servers, reducing latency and server load while improving performance and availability for global users.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">35.</span>How does HTTP/2 improve performance?</summary>
+          <div class="answer">HTTP/2 multiplexes multiple requests over a single connection, supports header compression, and allows server push, reducing latency compared to HTTP/1.1's request/response limitations.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">36.</span>What is browser caching and how do you control it?</summary>
+          <div class="answer">Browser caching stores resources locally to avoid re-downloading. Control it via HTTP cache headers (Cache-Control, Expires, ETag) and use cache-busting strategies (hashes) for updates.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">37.</span>What are service workers and how do they enable PWAs?</summary>
+          <div class="answer">Service workers are scripts that run in the background to intercept network requests, cache assets, and enable offline experiences. They’re a key building block for Progressive Web Apps (PWAs).</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">38.</span>Explain Progressive Web Apps (PWAs) and main benefits.</summary>
+          <div class="answer">PWAs are web apps that behave like native apps: installable, offline-capable, and fast. Benefits include improved performance, offline support, push notifications, and higher engagement.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">39.</span>Common performance metrics (FCP, LCP, CLS)?</summary>
+          <div class="answer">FCP (First Contentful Paint): time to first content. LCP (Largest Contentful Paint): time for main content to load. CLS (Cumulative Layout Shift): visual stability score. These are Core Web Vitals.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">40.</span>What is Cumulative Layout Shift (CLS) and how to avoid it?</summary>
+          <div class="answer">CLS measures unexpected layout shifts during page load. Avoid it by reserving space for images/ads, using size attributes, preloading fonts carefully, and avoiding late DOM inserts that shift content.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">41.</span>How to improve Largest Contentful Paint (LCP)?</summary>
+          <div class="answer">Optimize server response times, use critical CSS, defer non-essential JS, optimize and pre-load hero images, use a CDN, and minimize render-blocking resources to improve LCP.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">42.</span>What is First Contentful Paint (FCP)?</summary>
+          <div class="answer">FCP is when the browser renders the first piece of DOM content (text, image, canvas). It’s an indicator of perceived load speed.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">43.</span>Which tools do you use for performance testing?</summary>
+          <div class="answer">Common tools: Lighthouse (Chrome), WebPageTest, PageSpeed Insights, browser devtools Performance panel, and real-user monitoring tools for field data (RUM).</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">44.</span>Explain critical CSS and why it matters.</summary>
+          <div class="answer">Critical CSS contains the minimal styles required to render above-the-fold content. Inlining it speeds first paint by avoiding a separate CSS fetch before rendering.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">45.</span>How to manage web fonts (preload, font-display)?</summary>
+          <div class="answer">Use <code>&lt;link rel=\"preload\" as=\"font\" crossorigin&gt;</code> for critical fonts and <code>font-display: swap</code> in @font-face to reduce FOIT. Subset fonts and serve modern formats like WOFF2.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">46.</span>Icon fonts vs SVG icons — pros and cons?</summary>
+          <div class="answer">Icon fonts are easy to style like text but have accessibility and alignment issues. SVGs are resolution-independent, accessible, and more flexible for animation; prefer SVGs for modern projects.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">47.</span>When to inline SVG vs reference externally?</summary>
+          <div class="answer">Inline SVG when you need to style or animate shapes with CSS/JS or require accessibility. Use externally referenced SVGs to reduce HTML size and reuse across pages (but consider accessibility).</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">48.</span>How do you make SVGs accessible?</summary>
+          <div class="answer">Provide <code>role=\"img\"</code> and <code>&lt;title&gt;</code>/<code>&lt;desc&gt;</code> for meaning, use <code>aria-hidden</code> when decorative, and ensure focusability if interactive.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">49.</span>What is semantic markup for forms?</summary>
+          <div class="answer">Use <code>&lt;label&gt;</code> associated with inputs, group related controls in <code>&lt;fieldset&gt;</code> with <code>&lt;legend&gt;</code>, and choose appropriate input types for validation and accessibility.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">50.</span>How do you validate and sanitize user inputs?</summary>
+          <div class="answer">Perform server-side validation and sanitization to prevent injection/XSS. Use client-side validation for UX but never trust it. Use prepared statements and HTML escaping for outputs.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">51.</span>Common front-end security concerns (XSS, CSRF)?</summary>
+          <div class="answer">XSS: injection of malicious scripts. Prevent with output encoding, CSP, and sanitization. CSRF: unauthorized requests via authenticated sessions — prevent using anti-CSRF tokens and SameSite cookies.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">52.</span>How does Content Security Policy (CSP) help?</summary>
+          <div class="answer">CSP specifies valid sources for scripts, styles, images, and other resources, limiting where content can be loaded from and mitigating XSS attacks.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">53.</span>Why is HTTPS important?</summary>
+          <div class="answer">HTTPS encrypts data in transit, prevents tampering, and is required for modern features (service workers, geolocation) and SEO ranking advantages.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">54.</span>What is responsive typography and techniques to implement it?</summary>
+          <div class="answer">Responsive typography scales text across devices using fluid units (vw), <code>clamp()</code>, media queries, and relative units (rem) to keep readability consistent.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">55.</span>Compare rem, em and px units and when to use each.</summary>
+          <div class="answer">px: absolute pixel units. rem: root em (relative to root font-size) — good for consistent scaling. em: relative to the element’s font-size — useful for component-level scaling. Prefer rem for site-wide sizing and em for local adjustments.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">56.</span>How does the <code>clamp()</code> function help with fluid typography?</summary>
+          <div class="answer"><code>clamp(min, preferred, max)</code> allows fluid scaling between a minimum and maximum value, useful for responsive font sizes without many media queries.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">57.</span>What are CSS preprocessors and benefits of Sass/LESS?</summary>
+          <div class="answer">Preprocessors add features like variables, nesting, mixins, and functions to CSS. Sass/LESS improve maintainability and allow DRY styling patterns; they compile to standard CSS.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">58.</span>Explain the BEM naming convention and why use it.</summary>
+          <div class="answer">BEM (Block__Element--Modifier) provides predictable, readable class names that reduce collisions and clarify component structure, improving scalability of CSS codebases.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">59.</span>What is utility-first CSS (Tailwind) — pros/cons?</summary>
+          <div class="answer">Utility-first CSS provides small classes for styling directly in HTML (Tailwind). Pros: fast prototyping, consistency, reduced CSS file size. Cons: verbose markup and learning curve for class conventions.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">60.</span>What is CSS-in-JS and when does it make sense?</summary>
+          <div class="answer">CSS-in-JS binds styles to components in JavaScript, offering scoped styles, dynamic theming, and runtime composition. Useful in component-driven apps; may increase bundle size and complexity.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">61.</span>How do you structure CSS for a large project?</summary>
+          <div class="answer">Organize by components, utilities, and base styles. Use conventions (BEM or CSS modules), a design system, and build tooling (postcss, bundlers) to keep CSS maintainable and modular.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">62.</span>What are <code>contain</code> and <code>wil-change</code> and when to use them?</summary>
+          <div class="answer"><code>contain</code> limits browser rendering work to an element’s subtree, improving performance. <code>wil-change</code> (should be <code>will-change</code>) hints at upcoming changes for optimization; use sparingly to avoid resource overhead.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">63.</span>How do you approach cross-browser compatibility?</summary>
+          <div class="answer">Test in target browsers, use feature detection/polyfills, prefer progressive enhancement, use autoprefixer and modern CSS fallbacks, and add graceful degradation where needed.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">64.</span>Which browser developer tools and extensions do you use?</summary>
+          <div class="answer">Chrome/Edge DevTools, Firefox DevTools, Lighthouse, WebPageTest, React/Vue devtools, aXe or WAVE for accessibility, and tools for network profiling and CSS inspection.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">65.</span>What are design systems and why are they important?</summary>
+          <div class="answer">Design systems are collections of components, patterns, and guidelines that ensure consistency, speed up development, and make scaling a product easier across teams.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">66.</span>What are design tokens and how do they integrate with code?</summary>
+          <div class="answer">Design tokens are platform-agnostic variables (colors, spacing, typography) exported to code (CSS variables, JSON) to keep design consistent and easily themeable across platforms.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">67.</span>How do you maintain consistency across components and pages?</summary>
+          <div class="answer">Use a shared component library, design tokens, style guides, consistent naming conventions, and automated checks (linting, visual regression tests).</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">68.</span>What is the role of a style guide or pattern library?</summary>
+          <div class="answer">A style guide documents components, usage rules, and patterns for designers and developers, reducing ambiguity and ensuring consistent UI across projects.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">69.</span>How do you approach component reusability?</summary>
+          <div class="answer">Design components with clear APIs, isolate styles, document props/variants, and avoid tight coupling. Prefer composition over duplication and maintain accessible defaults.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">70.</span>What is accessibility testing and which tools do you use?</summary>
+          <div class="answer">Accessibility testing includes automated checks (aXe, Lighthouse), manual keyboard and screen reader testing, color contrast tools, and user testing with assistive tech.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">71.</span>Explain focus management and visible focus indicators.</summary>
+          <div class="answer">Focus management ensures keyboard focus moves logically. Visible focus indicators (outlines) show which element is focused. Use CSS :focus and ensure custom controls implement keyboard interactions.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">72.</span>How do you implement skip links and why?</summary>
+          <div class="answer">Skip links (e.g., <code>&lt;a href=\"#main\" class=\"skip\"&gt;Skip to content&lt;/a&gt;</code>) allow keyboard and screen reader users to bypass repetitive navigation and reach main content quickly.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">73.</span>What is ARIA-live and when to use it?</summary>
+          <div class="answer">ARIA-live regions announce dynamic content changes to screen readers. Use them for status updates, form validation messages, and live notifications where the DOM changes without focus change.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">74.</span>How do you design accessible navigation and menus?</summary>
+          <div class="answer">Use semantic <code>&lt;nav&gt;</code>, clear link text, keyboard-accessible menus (ARIA roles if necessary), manage focus for flyouts, and ensure visible focus and screen reader labels.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">75.</span>What are microinteractions and why do they matter?</summary>
+          <div class="answer">Microinteractions are small animations or feedback (button hover, toggles) that communicate state changes and make interfaces feel responsive and intuitive, improving UX.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">76.</span>Difference between wireframes, mockups, and prototypes?</summary>
+          <div class="answer">Wireframes are low-fidelity structural sketches, mockups are high-fidelity visual designs, and prototypes are interactive models used for usability testing and demonstration.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">77.</span>Which prototyping tools do you prefer?</summary>
+          <div class="answer">Common tools: Figma (collaboration, prototyping), Sketch (macOS design), Adobe XD, InVision. Choice depends on team workflow and collaboration needs.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">78.</span>How do you hand off designs to developers effectively?</summary>
+          <div class="answer">Provide design files with specs, tokens, exportable assets, component documentation, and sample data. Use tools like Figma Inspect, Storybook, and a shared design system to reduce ambiguity.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">79.</span>What is user testing and how to run simple usability tests?</summary>
+          <div class="answer">User testing observes real users completing tasks. For simple tests: define tasks, recruit representative users, run moderated sessions, record issues, and iterate on design based on findings.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">80.</span>How do you create user personas and why are they useful?</summary>
+          <div class="answer">Personas are synthesized user profiles based on research. They clarify target audiences, goals, and pain points to guide design decisions and prioritize features.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">81.</span>What is A/B testing and when is it appropriate?</summary>
+          <div class="answer">A/B testing compares variants to measure impact on metrics (conversion, engagement). Use when you have measurable goals and sufficient traffic to reach statistically significant results.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">82.</span>How do you measure the success of a design?</summary>
+          <div class="answer">Use metrics (engagement, conversion, task completion), qualitative feedback, usability testing, and analytics to measure whether the design meets business and user goals.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">83.</span>What is information architecture and why does it matter?</summary>
+          <div class="answer">Information architecture is organizing content and navigation to help users find information easily. Good IA improves findability, usability, and conversion.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">84.</span>How do you prioritize features during product design?</summary>
+          <div class="answer">Prioritize based on user needs, business value, effort (cost), and risk. Use methods like MoSCoW, RICE scoring, or impact/effort matrices to make trade-offs.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">85.</span>How do you handle feedback and iterate on designs?</summary>
+          <div class="answer">Collect feedback from users and stakeholders, categorize by impact, iterate quickly with prototypes, validate changes through testing, and keep a changelog of decisions.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">86.</span>Describe a time you solved a difficult design problem (behavioral).</summary>
+          <div class="answer">(Behavioral answer structure) Briefly describe context, the problem, action you took, and the outcome. Focus on measurable results and collaboration with stakeholders.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">87.</span>How do you estimate timelines for design work?</summary>
+          <div class="answer">Break tasks into smaller deliverables, estimate per task (best/worst case), factor in reviews/iterations, and add buffer. Communicate assumptions and update estimates as scope becomes clearer.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">88.</span>How do you stay current with web design trends and tech?</summary>
+          <div class="answer">Follow blogs, newsletters, Twitter/X, community forums, open-source projects, conferences, and continuous hands-on experimentation with new tools and patterns.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">89.</span>What is responsive email design and how does it differ from web design?</summary>
+          <div class="answer">Responsive email uses fluid layouts and table-based fallbacks due to inconsistent client support. It requires stricter fallbacks and testing across many clients, unlike web where modern CSS is widely supported.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">90.</span>Explain progressive enhancement for JavaScript-heavy interfaces.</summary>
+          <div class="answer">Provide basic functionality with server-rendered HTML and minimal JS, then enhance UI with JavaScript. This ensures baseline functionality if JS fails or is slow, and improves accessibility/performance.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">91.</span>How do you optimize critical assets for fast paint?</summary>
+          <div class="answer">Inline critical CSS, preload hero images/fonts, minimize render-blocking scripts, compress assets, and serve from a CDN to speed first meaningful paint.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">92.</span>What build tools and bundlers have you used?</summary>
+          <div class="answer">Common tools: Webpack, Vite, Parcel, Rollup. Use them for bundling, code splitting, asset pipeline, and development server features. Choice depends on project needs.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">93.</span>How do you use version control (Git) in design and front-end workflows?</summary>
+          <div class="answer">Use Git for code, branch feature work, create pull requests, and include design assets or links to design files in PRs. Keep commits small and descriptive, and use CI to catch issues early.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">94.</span>How do you approach working with product managers and engineers?</summary>
+          <div class="answer">Communicate clearly, share prototypes, document requirements, prioritize features together, and iterate based on feedback while respecting technical constraints and timelines.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">95.</span>What is the role of analytics in design decisions?</summary>
+          <div class="answer">Analytics reveals user behavior, drop-off points, and conversion funnels, guiding design prioritization, hypothesis formulation, and validating the impact of design changes.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">96.</span>How would you redesign a slow legacy page?</summary>
+          <div class="answer">Audit with tools, identify bottlenecks (assets, render-blocking JS, server), prioritize fixes (critical assets, caching, images), and iteratively refactor while measuring improvements.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">97.</span>How do you balance aesthetics with usability and performance?</summary>
+          <div class="answer">Prioritize usability and performance first, then enhance aesthetics within constraints. Use measured trade-offs and test visual changes against metrics and user feedback.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">98.</span>Common pitfalls when designing for internationalization/localization?</summary>
+          <div class="answer">Not accounting for text expansion, RTL languages, date/number formats, cultural imagery, and hardcoded strings. Use localization frameworks and flexible layouts to avoid issues.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">99.</span>How do you handle accessibility for complex components (modals, carousels)?</summary>
+          <div class="answer">Use ARIA roles and attributes, trap focus within modals, return focus on close, provide keyboard controls, ensure proper labels, and test with screen readers and keyboard only.</div>
+        </details>
+
+        <details class="qa"><summary><span class="q-number">100.</span>What resources do you recommend for continued learning?</summary>
+          <div class="answer">MDN Web Docs, W3C/WCAG guidelines, CSS-Tricks, Smashing Magazine, A List Apart, Frontend Handbook, community blogs, and courses (freeCodeCamp, Coursera), plus hands-on practice and code reviews.</div>
+        </details>
+
+        <!-- Q&A entries end -->
+      </div>
+    </section>
+
+    <div class="footer">Want these exported as PDF, Markdown, or CSV — or expanded answers with code examples? Tell me which format and I'll produce it.</div>
+  </div>
+
+  <script>
+    // Live search/filter (searches both question text and answer text)
+    const searchInput = document.getElementById('search');
+    const qaDetails = Array.from(document.querySelectorAll('.qa'));
+    const countEl = document.getElementById('count');
+    const copyBtn = document.getElementById('copyBtn');
+    const printBtn = document.getElementById('printBtn');
+
+    function normalize(s){
+      return s.replace(/\\s+/g,' ').trim().toLowerCase();
+    }
+
+    function updateFilter(){
+      const q = normalize(searchInput.value || '');
+      let visible = 0;
+      qaDetails.forEach((d, idx) => {
+        const text = normalize(d.textContent || '');
+        if(!q || text.includes(q)){
+          d.style.display = '';
+          visible++;
+        } else {
+          d.style.display = 'none';
+          // collapse closed items for printing clarity
+          d.removeAttribute('open');
+        }
+      });
+      countEl.textContent = (visible) + ' Q&A';
+    }
+
+    searchInput.addEventListener('input', updateFilter);
+
+    copyBtn.addEventListener('click', async () => {
+      // Gather visible Q&A text
+      const visible = qaDetails.filter(d => d.style.display !== 'none');
+      const lines = visible.map((d, i) => {
+        const qEl = d.querySelector('summary');
+        const aEl = d.querySelector('.answer');
+        const qText = qEl ? qEl.textContent.replace(/^\\d+\\.\\s*/, '').trim() : '';
+        const aText = aEl ? aEl.textContent.trim() : '';
+        return `${i+1}. ${qText}\\n${aText}\\n`;
+      });
+      const text = lines.join('\\n');
+      try {
+        await navigator.clipboard.writeText(text);
+        copyBtn.textContent = 'Copied!';
+        setTimeout(()=> copyBtn.textContent = 'Copy Visible', 1000);
+      } catch (e) {
+        alert('Unable to copy to clipboard. You can select and copy manually.');
+      }
+    });
+
+    printBtn.addEventListener('click', () => window.print());
+
+    // Initialize count
+    updateFilter();
+  </script>
+</body>
+</html>
